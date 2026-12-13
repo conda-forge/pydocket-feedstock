@@ -45,6 +45,8 @@ requirements:
 test:
   imports:
     - docket
+    - key_value.aio.stores.memory
+    - key_value.aio.stores.redis
   requires:
     - pip
   commands:
