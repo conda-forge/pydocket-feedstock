@@ -1,5 +1,5 @@
 {% set name = "pydocket" %}
-{% set version = "0.35.0" %}
+{% set version = "0.36.1" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: abc797ebc68ad4af7451d5b85092e725e7ae7742f6b2e5284145a3d455b0a7c0
+  sha256: cf2f5e41ecae0f37189c71458f762b12682097cafa76334211a633e3e9d07da8
 
 build:
   number: 0
